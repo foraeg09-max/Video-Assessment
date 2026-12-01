@@ -1,0 +1,21 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Department-scoped path. Candidates may only CREATE video chunks inside their own folder, for their current attempt,
+    // while the assessment is still editable. No overwrite, no delete, no read-back.
+    match /assessments/{dept}/{uid}/{attempt}/{clipId}/{chunk} {
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.role == 'candidate'
+        && request.resource.size > 0 && request.resource.size < 20 * 1024 * 1024
+        && request.resource.contentType.matches('video/(webm|mp4).*')
+        && chunk.matches('chunk_[0-9]{6}[.](webm|mp4)')
+        && clipId.matches('(main|rr_[A-Z][0-9]_[0-9]{1,2})')
+        && firestore.get(/databases/(default)/documents/assessments/$(uid)).data.session.status in ['draft', 'pushed_back']
+        && dept == firestore.get(/databases/(default)/documents/assessments/$(uid)).data.candidate.deptSlug
+        && attempt == 'a' + string(firestore.get(/databases/(default)/documents/assessments/$(uid)).data.session.attemptNumber);
+      allow read, update, delete: if false;   // staff playback uses short-lived signed URLs from a Cloud Function
+    }
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

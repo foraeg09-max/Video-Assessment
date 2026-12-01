@@ -1,0 +1,48 @@
+rules_version = '2';
+// Default-deny. Every write to business data goes through Cloud Functions (Admin SDK),
+// so clients cannot forge scores, statuses, roles or approvals.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function role() { return signedIn() && 'role' in request.auth.token ? request.auth.token.role : 'none'; }
+    function isAdmin() { return role() == 'admin'; }
+    function isEvaluator() { return role() == 'evaluator'; }
+    function isStaff() { return isAdmin() || isEvaluator(); }
+    function deptOk(d) { return isAdmin() || (isEvaluator() && 'departments' in request.auth.token && d in request.auth.token.departments); }
+
+    // Public, non-sensitive: department list for the entry form.
+    match /config/public {
+      allow get: if true;
+      allow write: if isAdmin() && request.resource.data.keys().hasOnly(['departments'])
+        && request.resource.data.departments is list && request.resource.data.departments.size() <= 100;
+    }
+
+    // Versioned rubric (scoring guides, capability/value tags): staff read only. Admin edits go through the saveRubric function.
+    match /rubrics/{rid} {
+      allow read: if isStaff();
+      allow write: if false;
+    }
+
+    // Candidate-visible record: identity, session, question snapshot, timestamps, push-back note. No scores.
+    match /assessments/{id} {
+      allow get: if signedIn() && (request.auth.uid == id || (isStaff() && deptOk(resource.data.candidate.department)));
+      allow list: if isStaff() && deptOk(resource.data.candidate.department);
+      allow write: if false;
+
+      // aiEvaluation + humanEvaluation (scores, summaries, evaluator notes): staff only, never the candidate.
+      match /evaluation/{doc} {
+        allow read: if isStaff() && deptOk(get(/databases/$(database)/documents/assessments/$(id)).data.candidate.department);
+        allow write: if false;
+      }
+    }
+
+    match /evaluators/{uid} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow write: if false;
+    }
+    match /auditLogs/{x} { allow read: if isAdmin(); allow write: if false; }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}

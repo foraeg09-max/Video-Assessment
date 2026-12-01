@@ -1,0 +1,461 @@
+{
+ "rubricId": "cohort-4-leadership-v1",
+ "title": "Cohort 4 Leadership Video Assessment Rubric",
+ "targetCohortSize": 119,
+ "allowedLanguages": [
+  "en",
+  "ur"
+ ],
+ "defaultLanguage": "en",
+ "valuesFramework": [
+  "Continuous Improvement",
+  "Leadership",
+  "Accountability & Ownership",
+  "Team Work",
+  "Open Communication",
+  "Safety"
+ ],
+ "capabilitiesFramework": [
+  "Business Judgment & Decision-Making",
+  "Competing Priorities & Trade-Offs",
+  "Influencing & Working Across Functions",
+  "Accountability & Ownership",
+  "Feedback, Uncertainty & Change"
+ ],
+ "questions": [
+  {
+   "questionId": "S1",
+   "order": 1,
+   "kind": "situational",
+   "prompt": "Three days from a major milestone, client pressing hard, a team member flags an unconfirmed safety concern that could delay delivery by a week. What do you do and how do you communicate to the client and team?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Competing Priorities & Trade-Offs",
+   "alignedValues": [
+    "Safety"
+   ],
+   "scoringGuide": {
+    "1": "Continues work while waiting for confirmation, asks the team member to hold off, hands it entirely to someone else, or puts the milestone first.",
+    "3": "Says safety comes first and will investigate, but is vague on how. Client message is general. Few options offered and little attention to the team member.",
+    "5": "Pauses or escalates immediately and verifies facts with the team member and safety team. Does not proceed until cleared. Tells the client early with options (re-sequence, add resources, partial handover) and a revised date. Thanks the team member and keeps reporting open."
+   },
+   "strongIndicators": [
+    "Stops or escalates promptly and verifies facts",
+    "Does not trade safety for schedule or cost",
+    "Offers the client options, not just a 'no'",
+    "Speaks up on near-misses and risks beyond own function"
+   ],
+   "redFlags": [
+    "'Wait and see' on a safety concern",
+    "Treats safety as someone else's job or as paperwork",
+    "Hides or downplays an issue",
+    "Puts client or milestone ahead of risk"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "S2",
+   "order": 2,
+   "kind": "behavioural",
+   "prompt": "Describe a time you stopped, challenged or changed work because of a safety or risk concern. What was at stake and what was the outcome?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Accountability & Ownership",
+   "alignedValues": [
+    "Safety"
+   ],
+   "scoringGuide": {
+    "1": "No real example, only talks about policy. Or the example shows they did not act, or blames others.",
+    "3": "Real example but action was routine or prompted by others. Limited on consequences or follow-up.",
+    "5": "Specific, personal example. Clear about what was at stake. Acted despite pressure. Describes outcome and what changed afterwards. Acknowledges the cost."
+   },
+   "strongIndicators": [
+    "Stops or escalates promptly and verifies facts",
+    "Does not trade safety for schedule or cost",
+    "Offers the client options, not just a 'no'",
+    "Speaks up on near-misses and risks beyond own function"
+   ],
+   "redFlags": [
+    "'Wait and see' on a safety concern",
+    "Treats safety as someone else's job or as paperwork",
+    "Hides or downplays an issue",
+    "Puts client or milestone ahead of risk"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "A1",
+   "order": 3,
+   "kind": "behavioural",
+   "prompt": "Tell me about a decision of yours that did not turn out as expected. What happened, what was your role and what did you do next?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Accountability & Ownership",
+   "secondaryCapability": "Feedback, Uncertainty & Change",
+   "alignedValues": [
+    "Accountability & Ownership"
+   ],
+   "scoringGuide": {
+    "1": "Blames others or circumstances. Trivial example or 'cannot think of one'. No learning.",
+    "3": "Genuine example but low impact. Shares ownership with 'we'. Lesson is stated but generic.",
+    "5": "Meaningful decision of their own. Clear 'I'. Names the impact on others and the business. Owned it openly. Took corrective action and applied the lesson later."
+   },
+   "strongIndicators": [
+    "Uses 'I', names specific consequences",
+    "Admits mistakes without being prompted",
+    "Fixes the issue and prevents recurrence",
+    "Follows through on commitments"
+   ],
+   "redFlags": [
+    "Blames others or circumstances",
+    "Vague or trivial examples",
+    "Pushes ownership upward",
+    "Waits to be told what to do"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "A2",
+   "order": 4,
+   "kind": "situational",
+   "prompt": "A project you inherited is behind schedule because of your predecessor's choices. Your manager asks who is responsible. How do you respond and what do you do?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Accountability & Ownership",
+   "secondaryCapability": "Influencing & Working Across Functions",
+   "alignedValues": [
+    "Accountability & Ownership"
+   ],
+   "scoringGuide": {
+    "1": "Blames the predecessor or dodges the question. No recovery action.",
+    "3": "Factual answer and a plan, but distances self ('not my doing') or the plan lacks specifics.",
+    "5": "Gives facts without blame. Accepts accountability for the project from now on. Presents a recovery plan with owners and dates. Reports openly to the manager."
+   },
+   "strongIndicators": [
+    "Uses 'I', names specific consequences",
+    "Admits mistakes without being prompted",
+    "Fixes the issue and prevents recurrence",
+    "Follows through on commitments"
+   ],
+   "redFlags": [
+    "Blames others or circumstances",
+    "Vague or trivial examples",
+    "Pushes ownership upward",
+    "Waits to be told what to do"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "L1",
+   "order": 5,
+   "kind": "situational",
+   "prompt": "You must choose between a faster, riskier option and a safer, costlier one with incomplete data. Your team is split. How do you decide and bring the team with you?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Competing Priorities & Trade-Offs",
+   "alignedValues": [
+    "Leadership"
+   ],
+   "scoringGuide": {
+    "1": "Defers, waits for consensus or escalates. Or decides alone ignoring the team. No criteria.",
+    "3": "Chooses an option with sound but one-sided reasoning. Team involvement limited to informing or a vote. Little on contingency.",
+    "5": "Sets criteria (risk, cost, time, safety). Identifies what data can be obtained quickly. Makes a clear call with a fallback or trigger point. Listens to dissent, explains reasoning, secures commitment. Owns the outcome."
+   },
+   "strongIndicators": [
+    "Sets criteria and direction",
+    "Decides in time with incomplete data",
+    "Brings people along and credits others",
+    "Influences without formal authority"
+   ],
+   "redFlags": [
+    "Defers or avoids deciding",
+    "Relies on position or hierarchy",
+    "Takes credit",
+    "Ignores dissent"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "L2",
+   "order": 6,
+   "kind": "behavioural",
+   "prompt": "Describe a time you led people or an initiative without formal authority. How did you get buy-in and what was the result?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Influencing & Working Across Functions",
+   "secondaryCapability": null,
+   "alignedValues": [
+    "Leadership"
+   ],
+   "scoringGuide": {
+    "1": "No real example without authority. Relied on position or escalation. Takes all the credit.",
+    "3": "Some influence, but generic persuasion or relied on a sponsor. Result unclear.",
+    "5": "Specific situation. Understood others' interests. Used evidence and relationships to gain buy-in. Measurable result. Credits others."
+   },
+   "strongIndicators": [
+    "Sets criteria and direction",
+    "Decides in time with incomplete data",
+    "Brings people along and credits others",
+    "Influences without formal authority"
+   ],
+   "redFlags": [
+    "Defers or avoids deciding",
+    "Relies on position or hierarchy",
+    "Takes credit",
+    "Ignores dissent"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "T1",
+   "order": 7,
+   "kind": "situational",
+   "prompt": "Two functions are competing for the same limited resources (engineers or budget). Both priorities are valid and you sit between them. What do you do?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Influencing & Working Across Functions",
+   "secondaryCapability": "Competing Priorities & Trade-Offs",
+   "alignedValues": [
+    "Team Work"
+   ],
+   "scoringGuide": {
+    "1": "Picks a side for political reasons, avoids the conflict, or lets it escalate.",
+    "3": "Fair and brings both sides together, but solution is a simple split or leaves the decision to a manager.",
+    "5": "Clarifies each side's goals and constraints. Links to the overall business objective. Explores options (phasing, sharing). Decides on transparent criteria or escalates with a recommendation. Keeps both relationships intact."
+   },
+   "strongIndicators": [
+    "Seeks shared goals across functions",
+    "Finds options that serve all sides",
+    "Uses transparent criteria",
+    "Builds relationships and shares credit"
+   ],
+   "redFlags": [
+    "Picks sides politically",
+    "Silo thinking",
+    "Blames other functions",
+    "Avoids conflict"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "T2",
+   "order": 8,
+   "kind": "behavioural",
+   "prompt": "Tell me about a time you had to rely on people outside your function to deliver. What made it work or not work?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Influencing & Working Across Functions",
+   "secondaryCapability": null,
+   "alignedValues": [
+    "Team Work"
+   ],
+   "scoringGuide": {
+    "1": "Blames other functions. Generalises ('they never deliver'). No own contribution.",
+    "3": "Reasonable example but explains outcomes mainly through the other party's behaviour. Limited self-reflection.",
+    "5": "Specific dependency. Explains what they did to build the working relationship (clear expectations, regular check-ins, understanding the other's pressures). Candid about what went wrong and what they learned."
+   },
+   "strongIndicators": [
+    "Seeks shared goals across functions",
+    "Finds options that serve all sides",
+    "Uses transparent criteria",
+    "Builds relationships and shares credit"
+   ],
+   "redFlags": [
+    "Picks sides politically",
+    "Silo thinking",
+    "Blames other functions",
+    "Avoids conflict"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "O1",
+   "order": 9,
+   "kind": "situational, feedback twist",
+   "prompt": "You present your plan to senior leadership and a senior colleague criticises it publicly. Some criticism is fair, some is not. What do you do in the moment and afterwards?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Feedback, Uncertainty & Change",
+   "secondaryCapability": null,
+   "alignedValues": [
+    "Open Communication"
+   ],
+   "scoringGuide": {
+    "1": "Argues, withdraws, retaliates or ignores the feedback. Or accepts all of it without thinking.",
+    "3": "Calm but somewhat defensive or generic. Follows up mainly to protect their position.",
+    "5": "Stays composed. Acknowledges valid points, asks clarifying questions, does not defend or retaliate. Follows up privately, separates fair from unfair with evidence, updates the plan and communicates the change. Thanks the colleague."
+   },
+   "strongIndicators": [
+    "Speaks up early, honestly and respectfully",
+    "Receptive to feedback and separates fair from unfair",
+    "Shares information proactively",
+    "Clear, fact-based messages"
+   ],
+   "redFlags": [
+    "Defensive or dismissive",
+    "Avoids difficult conversations",
+    "Withholds information",
+    "Aggressive or blunt without care"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "O2",
+   "order": 10,
+   "kind": "behavioural",
+   "prompt": "Tell me about a time you delivered a difficult message upward or to a peer. How did you handle it and how was it received?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Influencing & Working Across Functions",
+   "secondaryCapability": "Accountability & Ownership",
+   "alignedValues": [
+    "Open Communication"
+   ],
+   "scoringGuide": {
+    "1": "Avoided it, passed it through others or email, or delivered it aggressively.",
+    "3": "Message delivered but softened or delayed. Limited preparation or follow-up.",
+    "5": "Specific tough message. Prepared with facts. Chose the timing and setting. Respectful and clear. Handled the reaction. Reflects on the result."
+   },
+   "strongIndicators": [
+    "Speaks up early, honestly and respectfully",
+    "Receptive to feedback and separates fair from unfair",
+    "Shares information proactively",
+    "Clear, fact-based messages"
+   ],
+   "redFlags": [
+    "Defensive or dismissive",
+    "Avoids difficult conversations",
+    "Withholds information",
+    "Aggressive or blunt without care"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "C1",
+   "order": 11,
+   "kind": "behavioural",
+   "prompt": "Describe a process, practice or result you improved that nobody asked you to. How did you identify the opportunity and what changed?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Accountability & Ownership",
+   "alignedValues": [
+    "Continuous Improvement"
+   ],
+   "scoringGuide": {
+    "1": "No genuine example, or only followed a mandated programme.",
+    "3": "Real improvement but prompted by others or small in scale. Limited measurement.",
+    "5": "Self-initiated. Used evidence to show the problem. Measured before and after. Brought others on board. Sustained it beyond the first win and shared it."
+   },
+   "strongIndicators": [
+    "Spots opportunities unprompted",
+    "Uses data and measures impact",
+    "Adapts when assumptions change",
+    "Embeds and shares learning"
+   ],
+   "redFlags": [
+    "'We have always done it this way'",
+    "Changes without evidence",
+    "Rigid when plans change",
+    "No follow-through"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "C2",
+   "order": 12,
+   "kind": "situational, uncertainty twist",
+   "prompt": "Halfway through a project a major assumption changes (scope, budget or client direction). You have 24 hours to respond. How do you re-plan and what do you tell stakeholders?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Feedback, Uncertainty & Change",
+   "alignedValues": [
+    "Continuous Improvement"
+   ],
+   "scoringGuide": {
+    "1": "Freezes or panics, insists on the original plan, or hides the change.",
+    "3": "Sensible plan but reactive. Stakeholder message is generic. Limited on trade-offs.",
+    "5": "Takes time to understand the change. Re-baselines scope, schedule and cost. Identifies options and risks and prioritises. Communicates early with a clear message and next update. Stays flexible."
+   },
+   "strongIndicators": [
+    "Spots opportunities unprompted",
+    "Uses data and measures impact",
+    "Adapts when assumptions change",
+    "Embeds and shares learning"
+   ],
+   "redFlags": [
+    "'We have always done it this way'",
+    "Changes without evidence",
+    "Rigid when plans change",
+    "No follow-through"
+   ],
+   "optional": false,
+   "active": true
+  },
+  {
+   "questionId": "I1",
+   "order": 13,
+   "kind": "trade-offs",
+   "prompt": "Which of our values do you find hardest to live up to under pressure, and what do you do about it?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Competing Priorities & Trade-Offs",
+   "secondaryCapability": "Accountability & Ownership",
+   "alignedValues": [
+    "Continuous Improvement",
+    "Leadership",
+    "Accountability & Ownership",
+    "Team Work",
+    "Open Communication",
+    "Safety"
+   ],
+   "scoringGuide": {
+    "1": "'None, I live them all' or evasive.",
+    "3": "Names a value with generic reasons. Strategy is weak or vague.",
+    "5": "Names a real value and gives a specific example of when it slips. Has a concrete personal strategy and uses others for support. Clear self-awareness."
+   },
+   "strongIndicators": [],
+   "redFlags": [],
+   "optional": true,
+   "active": true
+  },
+  {
+   "questionId": "I2",
+   "order": 14,
+   "kind": "self-awareness / potential",
+   "prompt": "What would you do differently if you had a broader leadership role next year?",
+   "recommendedSeconds": 180,
+   "maxScore": 5,
+   "primaryCapability": "Business Judgment & Decision-Making",
+   "secondaryCapability": "Feedback, Uncertainty & Change",
+   "alignedValues": [
+    "Leadership"
+   ],
+   "scoringGuide": {
+    "1": "Focuses on title, status or personal benefit. No link to business or people.",
+    "3": "Reasonable but generic. Mostly extends the current role.",
+    "5": "Specific, realistic ideas tied to business needs. Recognises own gaps and what to learn. Thinks about people and the wider business, not just own function."
+   },
+   "strongIndicators": [],
+   "redFlags": [],
+   "optional": true,
+   "active": true
+  }
+ ],
+ "active": true
+}
